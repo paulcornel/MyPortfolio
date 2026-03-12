@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="active">
+        <a href="#" class="logo">
+            <img src="images/logo.png" alt="Logo">
+        </a>
+        <i class='bx bx-menu' id="menu-icon"></i>
+
+        <nav>
+            <a href="#" class="active">Home</a>
+            <a href="#">Services</a>
+            <a href="#">Resume</a>
+            <a href="#">Portfolio</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+
+    <!--Bars Background-->
+    <div class="bars-box active">
+        <div class="bar" style="--i:6;"></div>
+        <div class="bar" style="--i:5;"></div>
+        <div class="bar" style="--i:4;"></div>
+        <div class="bar" style="--i:3;"></div>
+        <div class="bar" style="--i:2;"></div>
+        <div class="bar" style="--i:1;"></div>
+    </div>
+
+    <!--Home Section-->
+    <section class="home active">
+        <div class="home-detail">
+            <h1>John Paul Cornel</h1>
+            <h2>I'm a 
+                <span style="--i:3;" data-text="Programmer">Programmer</span>
+                <span style="--i:2;" data-text="Video Editor">Video Editor</span>
+                <span style="--i:1;" data-text="Designer">Designer</span>
+            </h2>
+            <p> I am a BSIT graduate from MSU Naawan, 
+                majoring in database systems, with experience in data management, web development, system design, and video editing. 
+                I am currently working as an IT staff and am eager to apply my skills and continue growing in the IT field and Video Editing.
+           </p>
+                 <div class="btn-sci">
+                    <a href="https://drive.google.com/file/d/1pmRps42TGkXuRs56VdQR7sjWn8HGQejv/view?usp=drivesdk" class="btn" target="_blank">Download CV</a>
+                    <div class="sci">
+                        <a href="https://github.com/paulcornel" target="_blank"><i class='bx bxl-github'></i></a>
+                        <a href="https://www.linkedin.com/in/john-paul-cornel-5489462b0/" target="_blank"><i class='bx bxl-linkedin-square'></i></a>
+                        <a href="https://www.facebook.com/johnpaul.cornel.1" target="_blank"><i class='bx bxl-facebook-circle'></i></a>
+                    </div>
+                </div>
+        </div>
+
+        <div class="home-img">
+            <div class="img-box">
+                <div class="img-item">
+                    <img src="images/jp.png">
+                </div>
+            </div>
+        </div>
+    </section>
+  
+    <!--Service Section-->
+    <section class="service">
+        <h2 class="heading"> My <span>Services</span></h2>
+        <div class="services-container">
+            <div class="services-box">
+                <div class="icon">
+                    <i class='bx bx-code-alt'></i>
+                    <a href="#"><i class='bx bx-arrow-back' ></i></a>
+                </div>
+                <h3>Web Development</h3>
+                <p>Creating and maintaining websites, including both design and functionality.</p>
+            </div>
+
+            <div class="services-container">
+                <div class="services-box">
+                    <div class="icon">
+                        <i class='bx bxs-paint' ></i>
+                        <a href="#"><i class='bx bx-arrow-back' ></i></a>
+                    </div>
+                    <h3>UI Design</h3>
+                    <p>Focuses on creating user-friendly and visually appealing interfaces to enhance the overall user experience.</p>
+                </div>
+
+                <div class="services-container">
+                    <div class="services-box">
+                        <div class="icon">
+                            <i class='bx bx-camera' ></i>
+                            <a href="#"><i class='bx bx-arrow-back' ></i></a>
+                        </div>
+                        <h3>Video Editor</h3>
+                        <p>The art of capturing and editing video to tell compelling stories.</p>
+                </div>
+        </div>
+    </section>
+
+      <!--Resume Section-->
+    <section class="resume">
+        <div class="resume-container">
+            <div class="resume-box">
+                <h2>Why Hire Me?</h2>
+                <p class="desc">I am a dedicated IT graduate with skills in web development, database management, 
+                    and UI/UX design, and video editing. 
+                    I am eager to contribute, learn, and grow with your team.</p>
+                <button class="resume-btn active">Experience</button>
+                <button class="resume-btn">Education</button>
+                <button class="resume-btn">Skills</button>
+                <button class="resume-btn">About Me</button>
+            </div>
+
+            <div class="resume-box">
+                <div class="resume-detail experience active">
+                    <h2 class="heading">My <span>Experience</span></h2>
+                    <p class="desc">Here are some of my experience!</p>
+                    <div class="resume-list">
+                        <div class="resume-item">
+                            <p class="year">Internship</p>
+                            <h3>Junior Web Dev</h3>
+                            <p class="company">Syntactics Inc</p>
+                            <p>During my internship I was given the opportunity to be a junior web dev were I join on a team helping them make a system using different frameworks.</p>
+                        </div>
+                        <div class="resume-item">
+                            <p class="year">Capstone</p>
+                            <h3>Data Management</h3>
+                            <p class="company">Cemetery Information MS</p>
+                            <p>In a Cemetery Information Management System project, data management 
+                            ensures data accuracy, security, and easy retrieval for efficient cemetery operations.</p>
+                        </div>
+                        <div class="resume-item">
+                            <p class="year">IT Staff</p>
+                            <h3>IT Staff</h3>
+                            <p class="company">PGLDN</p>
+                            <p>As an IT staff, I ensure data accuracy, security, and easy retrieval 
+                                to support efficient operations in the Cemetery Information Management System.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="resume-detail education">
+                    <h2 class="heading">My <span>Education</span></h2>
+                    <p class="desc">Quality education, research, sustainability!</p>
+
+                    <div class="resume-list">
+                        <div class="resume-item">
+                            <p class="year">2020 - 2024</p>
+                            <h3>BSIT</h3>
+                            <p class="company">Mindanao State University at Naawan</p>
+                            <p>Bachelor of Science in Information Technology Major in Database Systems</p>
+                        </div>
+
+                        <div class="resume-item">
+                            <p class="year">2018 - 2020</p>
+                            <h3>STEM</h3>
+                            <p class="company">Lala National Hish School</p>
+                            <p>Science, Technology, Engineering and Mathematics(STEM) student</p>
+                        </div>
+
+                        <div class="resume-item">
+                            <p class="year">2014 - 2018</p>
+                            <h3>Junior High School</h3>
+                            <p class="company">Lala Proper Integrated School</p>
+                            <p>I completed my junior high and elementary education at Lala Proper Integrated School, 
+                                where I built a strong foundation in academics and personal growth.</p>
+                        </div>
+
+                        <div class="resume-item">
+                            <p class="year">2008 - 2014</p>
+                            <h3>Elementary</h3>
+                            <p class="company">Donggo-an Elementary School</p>
+                            <p>I completed my elementary education at Donggo-an Elementary School, where I developed my foundational skills and knowledge.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="resume-detail skills">
+                    <h2 class="heading">My <span>Skills</span></h2>
+                    <p class="desc">Here are some of my skills!</p>
+
+                    <div class="resume-list">
+                        <div class="resume-item">
+                            <i class='bx bxl-html5'></i>
+                            <span>HTML</span>
+                        </div>
+                    </div>
+
+                    <div class="resume-list">
+                        <div class="resume-item">
+                            <i class='bx bxl-css3' ></i>
+                            <span>CSS</span>
+                        </div>
+                    </div>
+
+                    <div class="resume-list">
+                        <div class="resume-item">
+                            <i class='bx bxl-javascript' ></i>
+                            <span>JavaScript</span>
+                        </div>
+                    </div>
+
+                    <div class="resume-list">
+                        <div class="resume-item">
+                            <i class='bx bxl-wordpress' ></i>
+                            <span>WordPress</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="resume-detail about">
+                    <h2 class="heading">About <span>Me</span></h2>
+                    <p class="desc">I am an IT graduate with skills in web development, database management, and UI/UX design. 
+                        I am eager to learn, grow, and contribute to innovative projects.</p>
+                    <div class="reume-lis">
+                        <div class="resume-item">
+                            <p>Name: <span>John Paul Cornel</span> </p>
+                        </div>
+                        <div class="resume-item">
+                            <p>Address: <span>Pacita Lala L.D.N</span> </p>
+                        </div>
+                        <div class="resume-item">
+                            <p>Age: <span>23 Years Old</span> </p>
+                        </div>
+                        <div class="resume-item">
+                            <p>Nationality: <span>Filipino</span> </p>
+                        </div>
+                        <div class="resume-item">
+                            <p>Email: <span>johnpaulcornel1122@gmail.com</span> </p>
+                        </div>
+                        <div class="resume-item">
+                            <p>Phone: <span>(+63)961-188-6474</span> </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+      <!--Portfolio Section-->
+    <section class="portfolio">
+        <h2 class="heading">Latest <span>Project</span></h2>
+        <div class="portfolio-container">
+            <div class="portfolio-box">
+                <div class="portfolio-detail active">
+                    <p class="numb">01</p>
+                    <h3>Inventory Management System</h3>
+                    <p>A system that tracks, organizes, and manages car parts stock, 
+                        helping businesses monitor availability, streamline orders, and maintain accurate inventory records.</p>
+                    <div class="tech">
+                        <p>Laravel</p>
+                    </div>
+                     <!--
+                    <div class="live-github">
+                        <a href="#"><i class='bx bx-arrow-back'></i><span>Live Project</span></a>
+                        <a href="#"><i class='bx bxl-github' ></i><span>Github Repository</span></a>
+                    </div>
+                    -->
+                </div>
+                <div class="portfolio-detail">
+                    <p class="numb">02</p>
+                    <h3>Password Management System</h3>
+                    <p>A secure tool that stores and manages passwords for Wi-Fi, servers, and other accounts, 
+                        while also keeping non-password information like usernames and access notes in one safe place.</p>
+                    <div class="tech">
+                        <p>Laravel BackPack</p>
+                    </div>
+                    <!--
+                    <div class="live-github">
+                        <a href="#"><i class='bx bx-arrow-back'></i><span>Live Project</span></a>
+                        <a href="#"><i class='bx bxl-github' ></i><span>Github Repository</span></a>
+                    </div>
+                    -->
+                </div>
+                <div class="portfolio-detail">
+                    <p class="numb">03</p>
+                    <h3>Cemetery Information Management System</h3>
+                    <p>A digital platform that organizes burial records, grave locations, and related data to ensure accurate, 
+                        secure, and easily retrievable information for efficient cemetery operations.</p>
+                    <div class="tech">
+                        <p>Laravel</p>
+                    </div>
+                     <!--
+                    <div class="live-github">
+                        <a href="#"><i class='bx bx-arrow-back'></i><span>Live Project</span></a>
+                        <a href="#"><i class='bx bxl-github' ></i><span>Github Repository</span></a>
+                    </div>
+                    -->
+                </div>
+            </div>
+
+            <div class="portfolio-box">
+                <div class="portfolio-carousel">
+                    <div class="image-slide">
+                        <div class="image-item">
+                            <img src="images/ims.png">
+                        </div>
+                        <div class="image-item">
+                            <img src="images/pass.jfif">
+                        </div>
+                        <div class="image-item">
+                            <img src="images/cims.png">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="navigation">
+                    <button class="arrow-left disabled"><i class='bx bx-chevron-left'></i></button>
+                    <button class="arrow-right"><i class='bx bx-chevron-right' ></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+      <!--Contact Section-->
+    <section class="contact">
+        <div class="contact-container">
+            <div class="contact-box">
+                <h2>Let's Work Together</h2>
+                <p class="desc">I'm excited to collaborate and bring creative, efficient solutions to your projects.</p>
+                <div class="contact-detail">
+                    <i class='bx bxs-phone'></i>
+                    <div class="detail">
+                        <p>Phone</p>
+                        <p>(+63) 9611 886 747</p>
+                    </div>
+                </div>
+
+                <div class="contact-detail">
+                    <i class='bx bxs-envelope' ></i>
+                    <div class="detail">
+                        <p>e-mail</p>
+                        <p>johnpaulcornel1122@gmail.com</p>
+                    </div>
+                </div>
+
+                <div class="contact-detail">
+                    <i class='bx bxs-map' ></i>
+                    <div class="detail">
+                        <p>Address</p>
+                        <p>P-3 Pacita Lala Lanao del Norte</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-box">
+                <form action="">
+                    <h2 class="heading">Contact <span>Me!</span></h2>
+                    <div class="field-box">
+                        <input type="text" placeholder="Full Name" required>
+                        <input type="email" placeholder="Email Address" required>
+                        <input type="text" placeholder="Phone Number" required>
+                        <input type="text" placeholder="Email Subject" required>
+                        <textarea name="" id="" placeholder="Your Message" required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <script src="index.js" defer></script>
+</body>
+</html>
